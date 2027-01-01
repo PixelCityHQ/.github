@@ -1,18 +1,18 @@
-# PixelCity Development
+# PixelCity
 
 **Open-source software for everyday work, security, and Linux.**
 
-PixelCity Development is an independent development organization based in Germany. We build practical tools with an emphasis on transparency, local control, and software that is easy to understand and maintain.
+PixelCity is an independent development organization based in Germany. We build practical tools with an emphasis on transparency, local control, and software that is easy to understand and maintain.
 
-[Website](https://pixelcity.dev/) · [PixelCity Lab](https://lab.pixelcity.dev/) · [Repositories](https://github.com/orgs/Pixelcity-dev/repositories)
+[Website](https://pixelcity.dev/) · [PixelCity Lab](https://lab.pixelcity.dev/) · [Repositories](https://github.com/orgs/PixelCityHQ/repositories)
 
 ## Our projects
 
 | Project | What it does | License |
 | --- | --- | --- |
-| [**Belegwerk**](https://github.com/Pixelcity-dev/belegwerk) | Validate, create, receive, and archive German electronic invoices (XRechnung and ZUGFeRD). | AGPL-3.0 |
-| [**Iris**](https://github.com/Pixelcity-dev/iris) | Local-first security toolkit: secret scanning, dependency and code analysis, infrastructure checks, SBOM, and SARIF reporting. | Apache-2.0 |
-| [**PixelCity Rig**](https://github.com/Pixelcity-dev/pixelcity-rig) | Native Linux control center for NVIDIA GPUs, telemetry, controls, and MangoHud profiles. | MIT |
+| [**Belegwerk**](https://github.com/PixelCityHQ/belegwerk) | Validate, create, receive, and archive German electronic invoices (XRechnung and ZUGFeRD). | AGPL-3.0 |
+| [**Iris**](https://github.com/PixelCityHQ/iris) | Local-first security toolkit: secret scanning, dependency and code analysis, infrastructure checks, SBOM, and SARIF reporting. | Apache-2.0 |
+| [**PixelCity Rig**](https://github.com/PixelCityHQ/pixelcity-rig) | Native Linux control center for NVIDIA GPUs, telemetry, controls, and MangoHud profiles. | MIT |
 
 ## Try our software
 
